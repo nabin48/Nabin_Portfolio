@@ -5,23 +5,54 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nabin Niroula | Personal Portfolio</title>
+    <meta name="description"
+content="Nabin Niroula is an Information Technology student and aspiring web developer passionate about web development, coding, and software engineering.">
+
+<meta name="keywords"
+content="Nabin Niroula, Web Developer, IT Student, Portfolio, HTML, CSS, JavaScript">
+
+<meta name="author" content="Nabin Niroula">
+
+<meta name="robots" content="index, follow">
+<!-- Open Graph Social Media Tags -->
+<meta property="og:title" content="Nabin Niroula | Portfolio">
+
+<meta property="og:description"
+content="Explore my portfolio, web development skills, and learning journey as an IT student.">
+
+<meta property="og:image"
+content="https://nabin48.github.io/Nabin_Portfolio/image/favicon.png">
+
+<meta property="og:url"
+content="https://nabin48.github.io/Nabin_Portfolio/">
+
+<meta property="og:type" content="website">
     <link rel="icon" type="image/png" href="image/favicon.png">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <header>
-        <nav class="navbar">
-            <h2 class="logo">Nabin Niroula</h2>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+    <nav class="navbar">
+
+        <h2 class="logo">Nabin Niroula</h2>
+
+        <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
 
     
 <section id="home" class="hero">
@@ -81,7 +112,7 @@
        
 
     
-<section id="about" class="about-section">
+<section id="about" class="about-section reveal">
 
     <h2>About Me</h2>
 
@@ -126,7 +157,7 @@
 
 
    
-<section id="skills" class="skills-section">
+<section id="skills" class="skills-section reveal">
 
     <h2>My Skills</h2>
 
@@ -180,7 +211,7 @@
 
    
 
-<section id="projects" class="projects-section">
+<section id="projects" class="projects-section reveal">
 
     <h2>My Projects</h2>
 
@@ -209,6 +240,11 @@
             <span>HTML | CSS | JavaScript</span>
 
             <p class="project-status">In Progress</p>
+            <a href="https://github.com/nabin48/Nabin_Portfolio"
+   target="_blank"
+   class="project-btn">
+   View Source Code
+</a>
         </div>
     </div>
 
@@ -217,7 +253,7 @@
 
     
 <!-- Contact Section -->
-<section id="contact">
+<section id="contact" class="contact section reveal">
     <h2>Contact Me</h2>
 
     <p>
@@ -236,14 +272,18 @@
 
     <p>Location: Nepal</p>
 </div>
+</section>
 <!-- Footer Section -->
 <footer>
     <p>© 2026 Nabin Niroula. All Rights Reserved.</p>
     <p>Designed and Developed by Nabin.</p>
 </footer>
 
- <script src="script.js"></script>
+<button id="backToTop" title="Go to top">
+    ↑
+</button>
 
+ <script src="script.js"></script>
 
 </body>
 </html>
