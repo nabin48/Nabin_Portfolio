@@ -154,14 +154,14 @@ footer {
     background: #111c32;
 }
 
-{
 
-    .hero h1 {
+
+.hero h1 {
         font-size: 34px;
  
 
             }
-        }        .hero-content {
+                .hero-content {
     max-width: 600px;
 }
 
